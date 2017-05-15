@@ -1,11 +1,13 @@
-=====================================================
-Contributor Documentation - Let's make great software
-=====================================================
+=========================
+Contributor Documentation 
+=========================
+
+**Let's make great software** 
 
 Welcome, it is great your here. I hope you find the following useful.
 
 Development Environment - Initial Checkout and Build
-----------------------------------------------------
+====================================================
 
 The gmail tool developer environment uses `zc.buildout <https://pypi.python.org/pypi/zc.buildout>`_
 The great benefit of using buildout is that is is easy to setup giving you an isolated python
