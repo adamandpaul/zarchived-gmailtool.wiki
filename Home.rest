@@ -3,7 +3,7 @@ Quick Links
 ===========
 
 - `gmailtool home page <https://github.com/adamandpaul/gmailtool>`_
-- `gmailtool issue tracker <https://github.com/adamandpaul/gmailtool/issues>`_ (questions, bus, issues or feature request are all welcome)
+- `gmailtool issue tracker <https://github.com/adamandpaul/gmailtool/issues>`_ (questions, bugs, issues or feature request are all welcome)
 - Contributor Documentation - your in the right place, see below :)
 
 =========================
@@ -25,7 +25,10 @@ itself, you just need Python 2.7.
 To build the environment:
 
 1. Grab a copy of the source code using `git clone` from either `git@github.com:adamandpaul/gmailtool.git` or
-   your own fork of the repository.
+   your own fork of the repository::
+
+       git clone git@github.com:adamandpaul/gmailtool.git
+       cd gmailtool
 
 2. Bootstrap the buildout by running::
 
