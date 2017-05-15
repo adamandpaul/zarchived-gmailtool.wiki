@@ -8,7 +8,7 @@ Quick Links:
 Contributor Documentation 
 =========================
 
-**Let's make great software** 
+**Making email automation with the gmail easy** 
 
 Welcome, it is great your here. I hope you find the following useful.
 
