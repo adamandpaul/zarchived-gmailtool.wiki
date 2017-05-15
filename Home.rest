@@ -1,3 +1,11 @@
+===========
+Quick Links
+===========
+
+- `gmailtool home page <https://github.com/adamandpaul/gmailtool>`_
+- `gmailtool issue tracker <https://github.com/adamandpaul/gmailtool/issues>`_ (questions, bus, issues or feature request are all welcome)
+- Contributor Documentation - your in the right place, see below :)
+
 =========================
 Contributor Documentation 
 =========================
