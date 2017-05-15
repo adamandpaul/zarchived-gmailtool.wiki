@@ -1,0 +1,36 @@
+=========================
+Let's make great software
+=========================
+
+Welcome, it is great your here. I hope you find the following useful
+
+Development Environment
+-----------------------
+
+The gmail tool developer environment uses `zc.buildout <https://pypi.python.org/pypi/zc.buildout>`_
+The great benefit of using buildout is that is is easy to setup giving you an isolated python
+environment with the tools to develop and test the package. You don't need to install buildout, it installs
+itself, you just need Python 2.7.
+
+Initial Checkout and Build
+++++++++++++++++++++++++++
+
+1. Grab a copy of the source code using `git clone` from either `git@github.com:adamandpaul/gmailtool.git` or
+   your own fork of the repository.
+
+2. Bootstrap the buildout by running::
+
+       python buildout-bootstrap.py
+
+3. Build the environment::
+
+       bin/buildout -N
+
+   This will take a few moments while buildout fetches the required dependencies and builds a mini dev
+   environment for you. After a minute or two you will have a fresh environment.
+
+4. Test that everything is working by running the unit tests::
+
+       bin/test
+
+Congratulations, your ready to begin making contributing code :)
