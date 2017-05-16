@@ -1,6 +1,7 @@
 Quick Links:
 
 - `gmailtool home page <https://github.com/adamandpaul/gmailtool>`_
+- `gmatiltool api docs <http://gmailtool.readthedocs.io>`_
 - `gmailtool issue tracker <https://github.com/adamandpaul/gmailtool/issues>`_ (questions, bugs, issues or feature request are all welcome)
 - Contributor Documentation - your in the right place, see below :)
 
