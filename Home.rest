@@ -44,3 +44,31 @@ To build the environment:
        bin/test
 
 Congratulations, your ready to begin making contributing code :)
+
+Development Environment Features
+================================
+
+Unit Tests
+----------
+
+Do write unit tests. The unit test auto discovery mechanism implemented in this tool is the test runner
+will search for python files in the gmailtool directory which match the pattern ``*_test.py`` We use the `zope
+test runner <https://pypi.python.org/pypi/zope.testrunner>`_ which can be run by going::
+
+    bin/test
+
+There are plenty of options on the test runner, you can view them by appending the ``--help`` flag::
+
+    bin/test --help
+
+Code Analysis
+-------------
+
+The code is passed through some code analysis using some tools such as `flake8 <https://pypi.python.org/pypi/flake8>`_. This is run as a pre-commit
+hook so you will get a nice message informing you of any issues you need to fix before committing code. If
+you want to run the code analysis manually you can run it by going::
+
+    bin/code-analysis
+
+
+
